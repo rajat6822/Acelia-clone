@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: helvetica;
+}
+
+html, 
+body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+}
+
+nav{
+    height: 12vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(4, 24, 28);
+    padding: 20px 200px;
+}
+nav #left-nav{
+    display: flex;
+    gap: 45px;
+    align-items: center;
+}
+nav #left-nav img{
+    height: 45px;
+}
+nav #left-nav h5{
+    font-size: 18px;
+    color: white;
+    font-weight: 200;
+}
+nav #left-nav h5:hover{
+    color: #ccc;
+    cursor: pointer;
+}
+nav button{
+    padding: 12px 22px;
+    font-size: 17px;
+    border: none;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+#page1{
+    height: 120vh;
+    width: 100%;
+    background-color: rgb(4, 24, 28);
+    color:#fff;
+    text-align: center;
+    padding-top: 60px;
+}
+#page1 h1{
+    font-size: 65px;
+    font-weight: 300;
+}
+#page1 p{
+    margin-top: 20px;
+    line-height: 25px;
+    font-size: 18px;
+    opacity: 0.65;
+}
+#page1 #images{
+    display: flex;
+    margin-top: 55px;
+    justify-content: space-evenly;
+    padding: 0 120px;
+}
+#page1 #images img{
+    height: 470px;
+    border-radius: 20px;
+}
+
+#page2{
+    height: 90%;
+    width: 100%;
+    display: flex;
+    padding-top: 80px;
+    gap: 80px;
+    background-color: rgb(252, 248, 242);
+}
+#page2 #page2-left{
+    height: 100%;
+    width: 20%;
+    text-align: right;
+}
+#page2 #page2-right{
+    height: 100%;
+    width: 80%;
+}
+#page2 #page2-right #top-right h1{
+    font-weight: 200;
+    font-size: 37px;
+}
+#page2 #page2-right #mid-right{
+    display: flex;
+    gap: 90px;
+    margin-top: 60px;
+}
+.content{
+    border-left: 1.5px solid #ddd;
+    padding-left: 20px;
+}
+#page2 #page2-right #mid-right h1{
+    font-size: 40px;
+    font-weight: 200;
+}
+#page2 #page2-right #mid-right p{
+    opacity: 0.7;
+    margin-top: 15px
+}
+#page2 #page2-right #bottom-right{
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-between;
+    width: 85%;
+}
+
+#page3{
+    height: 150%;
+    width: 100%;
+    padding: 70px 170px;
+}
+#page3 h6{
+    font-size: 15px;
+    font-weight: 100;
+}
+#page3 h1{
+    font-size: 60px;
+    font-weight: 300;
+    margin-top: 20px;
+}
+#page3 .cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+#page3 .cards #card {
+  position: relative;
+  overflow: hidden;
+  height: 370px;
+  width: 370px;
+  margin-top: 40px;
+  border-radius: 20px;
+  color: #fff;
+}
+
+#page3 .cards #card img {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+#page3 .cards #card #bottom-card {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 40%;
+  width: 100%;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0)
+  );
+}
+#page3 .cards #card #bottom-card h3{
+    position: absolute;
+    bottom: 40%;
+    left: 10%;
+    font-size: 20px;
+    font-weight: 600;
+}
+#page3 .cards #card #bottom-card h6{
+    position: absolute;
+    bottom: 20%;
+    left: 10%;
+    font-size: 17px;
+    color: rgba(255, 255, 255, 0.507);
+}
